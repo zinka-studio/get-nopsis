@@ -1,0 +1,3354 @@
+{
+ "scannedAt": "2026-12-01T08:49:48.373Z",
+ "fileName": "NOPSIS",
+ "fileKey": "vzrqkFpBydrIq29m7FpB7H",
+ "pages": [
+  {
+   "id": "18261:6693",
+   "name": "Design System"
+  },
+  {
+   "id": "18261:6700",
+   "name": "Build"
+  },
+  {
+   "id": "18260:4094",
+   "name": "Design — v2 (30.11)"
+  },
+  {
+   "id": "18124:2733",
+   "name": "Design — v1 (15.11)"
+  },
+  {
+   "id": "18095:822",
+   "name": "Wire — Flow · v2 (5.11)"
+  },
+  {
+   "id": "18056:2877",
+   "name": "Wire — Flow"
+  },
+  {
+   "id": "18015:1379",
+   "name": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18035:16782",
+   "name": "Wire — Raw"
+  },
+  {
+   "id": "0:1",
+   "name": "Start here"
+  }
+ ],
+ "styles": {
+  "paint": [
+   {
+    "id": "S:541b2fd23e8b3d6fcff6d9e9e6ebf9460fe104db,",
+    "name": "Accent 3",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   },
+   {
+    "id": "S:ccbf051b1f89dde2a91a036fad6eb8f3dd170639,",
+    "name": "Dark",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:97b1433e4c8576e1c9c6946b9874bdac858529da,",
+    "name": "Light",
+    "paints": [
+     {
+      "color": "#FFFEFA"
+     }
+    ]
+   },
+   {
+    "id": "S:eea47900a05d6078c6eb912141a7f679537d150c,",
+    "name": "Accent 1",
+    "paints": [
+     {
+      "color": "#E1FF00"
+     }
+    ]
+   },
+   {
+    "id": "S:49985575e71eb24038cf774a59477f4c126dfe4c,",
+    "name": "Accent 2",
+    "paints": [
+     {
+      "color": "#FF4081"
+     }
+    ]
+   },
+   {
+    "id": "S:15725e1b096fd9aea2edb76bde6bedb81c1b2b53,",
+    "name": "NOPSIS/Base/ink",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:629684628a6eb715e2e3fb25f7c4d09fc0c5130a,",
+    "name": "NOPSIS/Base/night",
+    "paints": [
+     {
+      "color": "#121212"
+     }
+    ]
+   },
+   {
+    "id": "S:e9c4d2fb18f894789637edb86c0c0dab7756041c,",
+    "name": "NOPSIS/Base/night-2",
+    "paints": [
+     {
+      "color": "#2B2B2B"
+     }
+    ]
+   },
+   {
+    "id": "S:7a91e452e58629d7e49ded29d4a37744d4e773e7,",
+    "name": "NOPSIS/Base/paper",
+    "paints": [
+     {
+      "color": "#FCFDE8"
+     }
+    ]
+   },
+   {
+    "id": "S:546e66303dc2656ad629e9c799564f228e7850f4,",
+    "name": "NOPSIS/Base/sheet",
+    "paints": [
+     {
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "id": "S:d7d4de18e8ba5db42122a97e829497e64d2aa516,",
+    "name": "NOPSIS/Base/fog",
+    "paints": [
+     {
+      "color": "#CBDADA"
+     }
+    ]
+   },
+   {
+    "id": "S:ff490be9cc7760dd7aa29062f39c60d5a5929f10,",
+    "name": "NOPSIS/Base/mute",
+    "paints": [
+     {
+      "color": "#5C6464"
+     }
+    ]
+   },
+   {
+    "id": "S:a8d90c8c8583e104e674356b1b0113b971e605b8,",
+    "name": "NOPSIS/Base/volt",
+    "paints": [
+     {
+      "color": "#F5FF00"
+     }
+    ]
+   },
+   {
+    "id": "S:06859dcea72e2185b719bfb7a7193106402ecef6,",
+    "name": "NOPSIS/Base/volt-soft",
+    "paints": [
+     {
+      "color": "#FBFFB8"
+     }
+    ]
+   },
+   {
+    "id": "S:dc438d0917ddcdd70e127f28e3363aa15de4b56d,",
+    "name": "NOPSIS/Base/volt-deep",
+    "paints": [
+     {
+      "color": "#D9E200"
+     }
+    ]
+   },
+   {
+    "id": "S:742989e0016348ef868c1518bb45d959f5075384,",
+    "name": "NOPSIS/Base/flare",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   },
+   {
+    "id": "S:6ae86fc08795de200cae7e4650a01561abe15c39,",
+    "name": "NOPSIS/Base/flare-soft",
+    "paints": [
+     {
+      "color": "#FFE5D6"
+     }
+    ]
+   },
+   {
+    "id": "S:e841742c6cab57905cf4308200962da2a50d1d99,",
+    "name": "NOPSIS/Base/punch",
+    "paints": [
+     {
+      "color": "#FF4081"
+     }
+    ]
+   },
+   {
+    "id": "S:35a79bd3f768def75974d0325907fdee23332e73,",
+    "name": "NOPSIS/Base/punch-soft",
+    "paints": [
+     {
+      "color": "#FFE3EC"
+     }
+    ]
+   },
+   {
+    "id": "S:e77730f6b36b83f020c29b43ac44fa2492495471,",
+    "name": "NOPSIS/Base/danger",
+    "paints": [
+     {
+      "color": "#C83C00"
+     }
+    ]
+   },
+   {
+    "id": "S:a525fcac881ec164c9e5459c1dc69d4ab254d0fb,",
+    "name": "NOPSIS/Bg/canvas",
+    "paints": [
+     {
+      "color": "#FEFEFE"
+     }
+    ]
+   },
+   {
+    "id": "S:005da80cbbbe959d5ff53095206958140f8ef0ba,",
+    "name": "NOPSIS/Bg/surface",
+    "paints": [
+     {
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "id": "S:bb6c19194001ec46af2e953221f13a44945857a4,",
+    "name": "NOPSIS/Bg/inverse",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:78ba976bf84a53f4eb6545b60db6fda70aac995f,",
+    "name": "NOPSIS/Bg/subtle",
+    "paints": [
+     {
+      "color": "#F7FF2D"
+     }
+    ]
+   },
+   {
+    "id": "S:56848b49549dbd23f2ba533836d3b6a326b164bd,",
+    "name": "NOPSIS/Text/primary",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:83fd94d90a436d4c8380d30e9885abcc64cddf73,",
+    "name": "NOPSIS/Text/muted",
+    "paints": [
+     {
+      "color": "#5C6464"
+     }
+    ]
+   },
+   {
+    "id": "S:8bdb1f478ffc3d170504247c5672d730847c10b1,",
+    "name": "NOPSIS/Text/inverse",
+    "paints": [
+     {
+      "color": "#EBF7F7"
+     }
+    ]
+   },
+   {
+    "id": "S:68d42adf626376b1d115ccc5f4a42b9aafead10b,",
+    "name": "NOPSIS/Text/on-volt",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:5507612b329e10fe91807d064c20df10828fd7f1,",
+    "name": "NOPSIS/Text/listen",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   },
+   {
+    "id": "S:6b332182bc7de8f3e6af23631bff8b6c2150488d,",
+    "name": "NOPSIS/Text/heard",
+    "paints": [
+     {
+      "color": "#FF4081"
+     }
+    ]
+   },
+   {
+    "id": "S:7191b4e00cdef8415c0006a84824fd0cd4daecd5,",
+    "name": "NOPSIS/Text/danger",
+    "paints": [
+     {
+      "color": "#C83C00"
+     }
+    ]
+   },
+   {
+    "id": "S:a9eb86c628abe3a919400e9a718e1650121a7e44,",
+    "name": "NOPSIS/Action/primary",
+    "paints": [
+     {
+      "color": "#F5FF00"
+     }
+    ]
+   },
+   {
+    "id": "S:36bd001bf959f7d9f0e8fc13be2894f8bb5817b3,",
+    "name": "NOPSIS/Action/primary-pressed",
+    "paints": [
+     {
+      "color": "#D9E200"
+     }
+    ]
+   },
+   {
+    "id": "S:d9e5a2e1f93cd45609f368b371ad46fdcf634ea8,",
+    "name": "NOPSIS/Action/inverse",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:0ad8c5985e05d505cf519c0dd386bf36a94fd379,",
+    "name": "NOPSIS/Action/danger",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:626949ba2e2cbb57b5101008aeffc96c0c7c1e35,",
+    "name": "NOPSIS/Accent/listen",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   },
+   {
+    "id": "S:b4844010777fd084077b6da0fa27bbab4b1705b5,",
+    "name": "NOPSIS/Accent/listen-soft",
+    "paints": [
+     {
+      "color": "#FFE5D6"
+     }
+    ]
+   },
+   {
+    "id": "S:6ed8f526b9e111bb1ffda14b10ee60f4aed375b0,",
+    "name": "NOPSIS/Accent/heard",
+    "paints": [
+     {
+      "color": "#FF4081"
+     }
+    ]
+   },
+   {
+    "id": "S:65fe30f64aa5a2264973a0ad6ffb450d034bc77f,",
+    "name": "NOPSIS/Accent/heard-soft",
+    "paints": [
+     {
+      "color": "#FFE3EC"
+     }
+    ]
+   },
+   {
+    "id": "S:73724f33105ea9c03127182f7abb8a90d3cc6ea0,",
+    "name": "NOPSIS/Marker/highlight",
+    "paints": [
+     {
+      "color": "#F5FF00"
+     }
+    ]
+   },
+   {
+    "id": "S:b6ee4c096ea821a7c8cdb969f943668001ecedf2,",
+    "name": "NOPSIS/Marker/highlight-soft",
+    "paints": [
+     {
+      "color": "#FBFFB8"
+     }
+    ]
+   },
+   {
+    "id": "S:abeb4aabdfd6f1728b0c6d46ee7a29dd00a1b23e,",
+    "name": "NOPSIS/Marker/pen",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   },
+   {
+    "id": "S:09396f3d3cec9196ca30e6cd95a5e41f074940ed,",
+    "name": "NOPSIS/Border/strong",
+    "paints": [
+     {
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:dbbfecb89304c7bcddb5e6d3a2f69efc907bc496,",
+    "name": "NOPSIS/Border/subtle",
+    "paints": [
+     {
+      "color": "#EEEFEF"
+     }
+    ]
+   },
+   {
+    "id": "S:e25dc232daa2e34c35fadb521965a3179339fea9,",
+    "name": "NOPSIS/Border/inverse",
+    "paints": [
+     {
+      "color": "#EBF7F7"
+     }
+    ]
+   },
+   {
+    "id": "S:b26a55cff6c4788dcbe166f92bb351e5111f625e,",
+    "name": "NOPSIS/Border/focus",
+    "paints": [
+     {
+      "color": "#FF4F00"
+     }
+    ]
+   }
+  ],
+  "text": [
+   {
+    "id": "S:a1611b8beb5c0453880c68feaa68aea47dc16e3f,",
+    "name": "Title Large",
+    "font": "Bagel Fat One Regular",
+    "size": 32,
+    "lineHeight": 38,
+    "letterSpacing": 1,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:6b016133338ec0cac268efcba512fe4b3fe95514,",
+    "name": "Title",
+    "font": "Bagel Fat One Regular",
+    "size": 22,
+    "lineHeight": 28,
+    "letterSpacing": 2,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:f80a84243c0d8d129f62777f037c1a5022bbff6e,",
+    "name": "Subtitle",
+    "font": "Supreme Bold",
+    "size": 17,
+    "lineHeight": 24,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:0a97cc4f80729e8822078cf3197fa5776ddf9703,",
+    "name": "Script",
+    "font": "Supreme Medium",
+    "size": 17,
+    "lineHeight": 26,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:17f687c89a74fe52ab2f0ed75c41aa2a1e594477,",
+    "name": "Body",
+    "font": "Supreme Regular",
+    "size": 14,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:53431359bf9fb4ea2e42688446755c617dc3088f,",
+    "name": "Body Bold",
+    "font": "Supreme Bold",
+    "size": 14,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:cf61e8a4b9d67bec93d952ca38452b0d234fb4ce,",
+    "name": "Button",
+    "font": "Supreme Bold",
+    "size": 14,
+    "lineHeight": 20,
+    "letterSpacing": 0.1,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:1244fe87b31f8210ef70956b5c125f1d55c7f293,",
+    "name": "Direction",
+    "font": "Supreme Italic",
+    "size": 13,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:ccd1cdf1cd68830b4222f78ad4b2db6f6db15966,",
+    "name": "Small",
+    "font": "Supreme Regular",
+    "size": 12,
+    "lineHeight": 18,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:52a61be1c46cfc9fc96007424b92608b0857234d,",
+    "name": "Eyebrow",
+    "font": "Supreme Bold",
+    "size": 10,
+    "lineHeight": 14,
+    "letterSpacing": 1.4,
+    "case": "UPPER",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:0bd82e7cd31c1efd95a542abd0c04b18549c346a,",
+    "name": "Wire/Display",
+    "font": "Supreme Bold",
+    "size": 32,
+    "lineHeight": 38,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:9a505e5a50c55c8f6ca94109ef6e6b8e4b6aba43,",
+    "name": "Wire/H1",
+    "font": "Supreme Bold",
+    "size": 22,
+    "lineHeight": 28,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:548d7c00dd7bb31627a37e04025b9dce97031d30,",
+    "name": "Wire/H2",
+    "font": "Supreme Bold",
+    "size": 17,
+    "lineHeight": 24,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:cc1fcda2bbf438828a2f1e6880cc795c362c6a15,",
+    "name": "Wire/Script",
+    "font": "Supreme Medium",
+    "size": 17,
+    "lineHeight": 26,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:501ca0c558afa4cb430adca87747a412e684faf3,",
+    "name": "Wire/Body",
+    "font": "Supreme Regular",
+    "size": 14,
+    "lineHeight": 20,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:65aa227f68d74d700ab8f66f2fc30cbae67a4149,",
+    "name": "Wire/Body Bold",
+    "font": "Supreme Bold",
+    "size": 14,
+    "lineHeight": 20,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:3b8da9536409c975a6ba8f28298eed89ad421bca,",
+    "name": "Wire/Direction",
+    "font": "Supreme Italic",
+    "size": 13,
+    "lineHeight": 20,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:c2fede24a42d9dcd5c7203046ae2f2b0a71e2684,",
+    "name": "Wire/Caption",
+    "font": "Supreme Regular",
+    "size": 12,
+    "lineHeight": 18,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:bccfcdff0f5b2b146e74ca2398f1d2d7de7cc4dc,",
+    "name": "Wire/Label",
+    "font": "Supreme Bold",
+    "size": 10,
+    "lineHeight": 14,
+    "letterSpacing": "6%",
+    "case": "UPPER",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:b7c9db3beeb7acd55e2174409b551d4ce84df1e8,",
+    "name": "Wire/Hebrew/Heading",
+    "font": "Heebo Bold",
+    "size": 22,
+    "lineHeight": 30,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:49710e9427a3f69089ca5df7c59975af742d7740,",
+    "name": "Wire/Hebrew/Body",
+    "font": "Heebo Regular",
+    "size": 14,
+    "lineHeight": 22,
+    "letterSpacing": "0%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:ebcdb4fd7f65c778f093d7e91fe53d0afba426e8,",
+    "name": "NOPSIS/Display/XL",
+    "font": "Bagel Fat One Regular",
+    "size": 60,
+    "lineHeight": 56,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:2ae3c3e213d3f6e5022e07fd473fbf09de07d657,",
+    "name": "NOPSIS/Display/Poster 76 · LH 56",
+    "font": "Bagel Fat One Regular",
+    "size": 76,
+    "lineHeight": 56,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:36b1d1a0c2de63679097638be8454fd3dd12c629,",
+    "name": "NOPSIS/Display/Poster 94",
+    "font": "Bagel Fat One Regular",
+    "size": 94,
+    "lineHeight": "88%",
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:28b559285217a46be02850e50df3b12208997664,",
+    "name": "NOPSIS/Display/Poster 60",
+    "font": "Bagel Fat One Regular",
+    "size": 60,
+    "lineHeight": "88%",
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:b7d17723c3ad8efd658bdee2d1b8aae329b53113,",
+    "name": "NOPSIS/Display/Poster 51",
+    "font": "Bagel Fat One Regular",
+    "size": 51,
+    "lineHeight": "88%",
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:d77a1a0b6eb3ed1f818ae9385c83edd5a8d94430,",
+    "name": "NOPSIS/Display/Poster 63",
+    "font": "Bagel Fat One Regular",
+    "size": 63,
+    "lineHeight": "86%",
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:51c799683ba4a322f74ed467f845f3dc580a00b8,",
+    "name": "NOPSIS/Display/Poster 76 · LH 86%",
+    "font": "Bagel Fat One Regular",
+    "size": 76,
+    "lineHeight": "86%",
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:1f34d4f86dcefc9e05dd8a3f9beeb2868519be57,",
+    "name": "NOPSIS/Display/Poster 76 · LH 70",
+    "font": "Bagel Fat One Regular",
+    "size": 76,
+    "lineHeight": 70,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:ee00357cfeabe1fe74203107e4cd65f47da2a48a,",
+    "name": "NOPSIS/Display/Poster 122",
+    "font": "Bagel Fat One Regular",
+    "size": 122,
+    "lineHeight": 112,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:3a68dd1633c1709fc8d97410a50eeb7e95ed393c,",
+    "name": "NOPSIS/Display/L",
+    "font": "Bagel Fat One Regular",
+    "size": 44,
+    "lineHeight": 44,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:a75ace4e120051238b39ef5a9e67d6b3ba2e4cbe,",
+    "name": "NOPSIS/Display/M",
+    "font": "Bagel Fat One Regular",
+    "size": 32,
+    "lineHeight": 34,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:5adc5b7bb97c72402cb0ea4c17acb2a5a4c32458,",
+    "name": "NOPSIS/Display/S",
+    "font": "Bagel Fat One Regular",
+    "size": 24,
+    "lineHeight": 28,
+    "letterSpacing": "3%",
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:311191afef3b40027165a7b6ce3896755531563e,",
+    "name": "NOPSIS/UI/Heading",
+    "font": "Supreme Bold",
+    "size": 20,
+    "lineHeight": 26,
+    "letterSpacing": -0.5,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:b4c7856407248a04891501fc6c7015280c6ca04d,",
+    "name": "NOPSIS/UI/Body L",
+    "font": "Supreme Regular",
+    "size": 17,
+    "lineHeight": 24,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:ed4025d37893d4904e4da15e035dd06e970b0d28,",
+    "name": "NOPSIS/UI/Body",
+    "font": "Supreme Regular",
+    "size": 15,
+    "lineHeight": 22,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:208f93b093ab73075351d5f0faa50e8c0b5d0a0f,",
+    "name": "NOPSIS/UI/Body Bold",
+    "font": "Supreme Bold",
+    "size": 15,
+    "lineHeight": 22,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:38a033fc1bc85c22700bc612761f09b9e6cd0a4e,",
+    "name": "NOPSIS/UI/Button",
+    "font": "Supreme Bold",
+    "size": 16,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:7637b28f8a9bc25291b81c7c734e3295f8690ae3,",
+    "name": "NOPSIS/UI/Caption",
+    "font": "Supreme Regular",
+    "size": 13,
+    "lineHeight": 18,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:efc376229d6efe0ad28b925ea8db6eb144555c91,",
+    "name": "NOPSIS/Script/Your line",
+    "font": "Supreme Bold",
+    "size": 22,
+    "lineHeight": 30,
+    "letterSpacing": -0.3,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:ffe6c351826b2242c274ca2c8bb0f33375b23c1f,",
+    "name": "NOPSIS/Script/Partner line",
+    "font": "Supreme Regular",
+    "size": 18,
+    "lineHeight": 26,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:8ab1ac00928b004c3075ea118939e5af11028894,",
+    "name": "NOPSIS/Script/Direction",
+    "font": "Supreme Italic",
+    "size": 13,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:0d9dd12e1482c3fa91d7be8616a29929a5c63110,",
+    "name": "NOPSIS/Script/Character",
+    "font": "Supreme Bold",
+    "size": 12,
+    "lineHeight": 16,
+    "letterSpacing": "6%",
+    "case": "UPPER",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:861f905f298ddca5f9d8776a1ccc6ff0c7127f02,",
+    "name": "NOPSIS/Label/Caps",
+    "font": "Supreme Bold",
+    "size": 11,
+    "lineHeight": 14,
+    "letterSpacing": "8%",
+    "case": "UPPER",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:f01e2ba7def2ccbb8ad7bd017cb1d6b1d10d1f12,",
+    "name": "NOPSIS/Label/Data",
+    "font": "Supreme Bold",
+    "size": 14,
+    "lineHeight": 18,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:73a315e61703f8d9a7d2783e165024b749f17dcb,",
+    "name": "NOPSIS/Label/Number",
+    "font": "Supreme Extrabold",
+    "size": 32,
+    "lineHeight": 36,
+    "letterSpacing": -1,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:67f101ac436b3fce891908e86f6598a45bb11a9f,",
+    "name": "NOPSIS/Marker/L",
+    "font": "Caveat Bold",
+    "size": 34,
+    "lineHeight": 34,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:fc575d24099de5a45c05bb8045ad59ffb6febb82,",
+    "name": "NOPSIS/Marker/M",
+    "font": "Caveat Bold",
+    "size": 24,
+    "lineHeight": 26,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:4c02a8bac7e4fb6dcd3c3d16bf4b2bb8a2f37431,",
+    "name": "NOPSIS/Marker/S",
+    "font": "Caveat Bold",
+    "size": 18,
+    "lineHeight": 20,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   },
+   {
+    "id": "S:48ab1ae9b7239969a51d71e51e5ff9d85d68386b,",
+    "name": "NOPSIS/Marker/XL",
+    "font": "Caveat Bold",
+    "size": 46,
+    "lineHeight": 34,
+    "letterSpacing": 0,
+    "case": "ORIGINAL",
+    "decoration": "NONE"
+   }
+  ],
+  "effect": [
+   {
+    "id": "S:606476c818f80f19bf4697b801a77a35890f138f,",
+    "name": "NEO_MORPHISM",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 11.328125,
+      "y": 11.328125,
+      "blur": 22.65625,
+      "spread": 0,
+      "color": "#AEAEC066"
+     },
+     {
+      "type": "DROP_SHADOW",
+      "x": -7.552083492279053,
+      "y": -7.552083492279053,
+      "blur": 22.65625,
+      "spread": 0,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "id": "S:d62eb4d5ab66febdfdaa8a3debb0be373944ce31,",
+    "name": "Neo 2",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 5.346875190734863,
+      "y": 5.346875190734863,
+      "blur": 10.693750381469727,
+      "spread": 0,
+      "color": "#AEAEC066"
+     },
+     {
+      "type": "DROP_SHADOW",
+      "x": -3.5645835399627686,
+      "y": -3.5645835399627686,
+      "blur": 10.693750381469727,
+      "spread": 0,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "id": "S:34186ebfa4e1a4dc41c7fe737a6d3b528f3f6e58,",
+    "name": "NOPSIS/Hard · sm",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 2,
+      "y": 2,
+      "blur": 0,
+      "spread": 0,
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:58743b6a793fbe46824e05ae4380d742623334fd,",
+    "name": "NOPSIS/Hard · md",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 5,
+      "y": 5,
+      "blur": 0,
+      "spread": 0,
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:8c48d305dcfe62ed29012e7b888519353b88c830,",
+    "name": "NOPSIS/Hard · lg",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 8,
+      "y": 8,
+      "blur": 0,
+      "spread": 0,
+      "color": "#1F1F1F"
+     }
+    ]
+   },
+   {
+    "id": "S:498376165b65cb91863826f929c61b9d7d5d6d0a,",
+    "name": "NOPSIS/Hard · volt",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 5,
+      "y": 6,
+      "blur": 0,
+      "spread": 0,
+      "color": "#8C8C8C"
+     }
+    ]
+   },
+   {
+    "id": "S:773c573791f2a54eacd9d8cb5d580a866cb1f9b9,",
+    "name": "NOPSIS/Hard · paper",
+    "effects": [
+     {
+      "type": "DROP_SHADOW",
+      "x": 5,
+      "y": 5,
+      "blur": 0,
+      "spread": 0,
+      "color": "#EBF7F7"
+     }
+    ]
+   }
+  ]
+ },
+ "variables": [],
+ "components": [
+  {
+   "id": "18126:1460",
+   "name": "Button",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 1414,
+   "h": 168,
+   "description": "Brutalist button: 2px ink border, hard shadow, 4px radius. Primary is volt (one per screen). Pressed: drop the shadow and nudge 3px down-right.",
+   "props": {
+    "Label": "TEXT",
+    "Show icon": "BOOLEAN",
+    "Icon": "INSTANCE_SWAP",
+    "Style": [
+     "Primary",
+     "Secondary",
+     "Dark",
+     "Danger",
+     "Ghost",
+     "Link"
+    ],
+    "Size": [
+     "L",
+     "M"
+    ]
+   },
+   "variants": [
+    "Style=Primary, Size=L",
+    "Style=Secondary, Size=L",
+    "Style=Dark, Size=L",
+    "Style=Danger, Size=L",
+    "Style=Ghost, Size=L",
+    "Style=Primary, Size=M",
+    "Style=Secondary, Size=M",
+    "Style=Dark, Size=M",
+    "Style=Danger, Size=M",
+    "Style=Ghost, Size=M",
+    "Style=Link, Size=M"
+   ]
+  },
+  {
+   "id": "18126:1476",
+   "name": "Icon Button",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 296,
+   "h": 80,
+   "props": {
+    "Icon": "INSTANCE_SWAP",
+    "Style": [
+     "Outline",
+     "Volt",
+     "Dark",
+     "Plain"
+    ]
+   },
+   "variants": [
+    "Style=Outline",
+    "Style=Volt",
+    "Style=Dark",
+    "Style=Plain"
+   ]
+  },
+  {
+   "id": "18126:1485",
+   "name": "Chip",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 336,
+   "h": 68,
+   "props": {
+    "Label": "TEXT",
+    "Show icon": "BOOLEAN",
+    "Icon": "INSTANCE_SWAP",
+    "State": [
+     "Default",
+     "Selected",
+     "Dark",
+     "Dark On"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Selected",
+    "State=Dark",
+    "State=Dark On"
+   ]
+  },
+  {
+   "id": "18126:1497",
+   "name": "Tag",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 268,
+   "h": 58,
+   "description": "Sticker tag. On hero moments rotate the instance -4° to +6°, never inside lists.",
+   "props": {
+    "Label": "TEXT",
+    "Color": [
+     "Volt",
+     "Punch",
+     "Ink",
+     "Outline"
+    ]
+   },
+   "variants": [
+    "Color=Volt",
+    "Color=Punch",
+    "Color=Ink",
+    "Color=Outline"
+   ]
+  },
+  {
+   "id": "18127:1447",
+   "name": "Text Field",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 1408,
+   "h": 104,
+   "props": {
+    "Label": "TEXT",
+    "Value": "TEXT",
+    "Show action": "BOOLEAN",
+    "Show helper": "BOOLEAN",
+    "Helper": "TEXT",
+    "Action": "TEXT",
+    "State": [
+     "Default",
+     "Filled",
+     "Focus",
+     "Error"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Filled",
+    "State=Focus",
+    "State=Error"
+   ]
+  },
+  {
+   "id": "18127:1457",
+   "name": "OTP Digit",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 260,
+   "h": 92,
+   "props": {
+    "Digit": "TEXT",
+    "State": [
+     "Empty",
+     "Active",
+     "Filled",
+     "Error"
+    ]
+   },
+   "variants": [
+    "State=Empty",
+    "State=Active",
+    "State=Filled",
+    "State=Error"
+   ]
+  },
+  {
+   "id": "18127:1462",
+   "name": "Toggle",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 160,
+   "h": 64,
+   "props": {
+    "On": [
+     "true",
+     "false"
+    ]
+   },
+   "variants": [
+    "On=true",
+    "On=false"
+   ]
+  },
+  {
+   "id": "18127:1486",
+   "name": "Choice Row",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 1504,
+   "h": 106,
+   "props": {
+    "Title": "TEXT",
+    "Subtitle": "TEXT",
+    "Show subtitle": "BOOLEAN",
+    "Kind": [
+     "Radio",
+     "Check"
+    ],
+    "Selected": [
+     "true",
+     "false"
+    ]
+   },
+   "variants": [
+    "Kind=Radio, Selected=true",
+    "Kind=Radio, Selected=false",
+    "Kind=Check, Selected=true",
+    "Kind=Check, Selected=false"
+   ]
+  },
+  {
+   "id": "18127:1487",
+   "name": "Toggle Row · v1",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 350,
+   "h": 72,
+   "props": {
+    "Title": "TEXT",
+    "Subtitle": "TEXT"
+   }
+  },
+  {
+   "id": "18127:1493",
+   "name": "Slider",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 350,
+   "h": 28,
+   "props": {}
+  },
+  {
+   "id": "18127:1524",
+   "name": "Top Bar",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 422,
+   "h": 176,
+   "props": {
+    "Overline": "TEXT",
+    "Title": "TEXT",
+    "Trailing": "BOOLEAN",
+    "Type": [
+     "Back",
+     "Scene"
+    ]
+   },
+   "variants": [
+    "Type=Back",
+    "Type=Scene"
+   ]
+  },
+  {
+   "id": "18127:1540",
+   "name": "Progress Steps",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 382,
+   "h": 94,
+   "props": {
+    "Step": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "variants": [
+    "Step=1",
+    "Step=2",
+    "Step=3"
+   ]
+  },
+  {
+   "id": "18127:1547",
+   "name": "Status Bar",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 422,
+   "h": 144,
+   "props": {
+    "Theme": [
+     "Light",
+     "Dark"
+    ]
+   },
+   "variants": [
+    "Theme=Light",
+    "Theme=Dark"
+   ]
+  },
+  {
+   "id": "18127:1552",
+   "name": "Home Indicator",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 422,
+   "h": 100,
+   "props": {
+    "Theme": [
+     "Light",
+     "Dark"
+    ]
+   },
+   "variants": [
+    "Theme=Light",
+    "Theme=Dark"
+   ]
+  },
+  {
+   "id": "18128:1432",
+   "name": "Marker/Highlight",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 220,
+   "h": 34,
+   "description": "Highlighter swipe behind the actor's own words. Scale to the line; sits behind text (bottom layer).",
+   "props": {}
+  },
+  {
+   "id": "18128:1434",
+   "name": "Marker/Circle",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 180,
+   "h": 70,
+   "description": "Hand-drawn circle around a word or button that matters right now.",
+   "props": {}
+  },
+  {
+   "id": "18128:1436",
+   "name": "Marker/Underline",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 200,
+   "h": 18,
+   "description": "Scribbled underline: words the app heard well, or a title emphasis.",
+   "props": {}
+  },
+  {
+   "id": "18128:1438",
+   "name": "Marker/Arrow",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 90,
+   "h": 70,
+   "description": "Hand arrow from a Marker note to the thing it explains.",
+   "props": {}
+  },
+  {
+   "id": "18128:1440",
+   "name": "Marker/Strike",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 160,
+   "h": 16,
+   "description": "Scratched-out word: a line the actor skipped or changed.",
+   "props": {}
+  },
+  {
+   "id": "18128:1442",
+   "name": "Marker/Burst",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 56,
+   "h": 56,
+   "description": "Burst sticker behind a number or NEW tag.",
+   "props": {}
+  },
+  {
+   "id": "18128:1514",
+   "name": "Script Line",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 1400,
+   "h": 332,
+   "description": "One line of the script. You = highlighter swipe (the actor marks their part). Listening = orange character + \"listening…\" note. Heard = pink underline on words that came out differently. Hidden = redaction bars (memorize mode).",
+   "props": {
+    "Role": [
+     "Partner",
+     "Direction",
+     "You",
+     "Listening",
+     "Heard",
+     "Hidden"
+    ],
+    "Theme": [
+     "Paper"
+    ]
+   },
+   "variants": [
+    "Role=Partner, Theme=Paper",
+    "Role=Direction, Theme=Paper",
+    "Role=You, Theme=Paper",
+    "Role=Listening, Theme=Paper",
+    "Role=Heard, Theme=Paper",
+    "Role=Hidden, Theme=Paper"
+   ]
+  },
+  {
+   "id": "18129:1453",
+   "name": "Hint Button",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 264,
+   "h": 96,
+   "description": "Hint fills over 7s of silence on the actor's turn. Full = volt, invites a tap.",
+   "props": {
+    "Fill": [
+     "0",
+     "57",
+     "100"
+    ]
+   },
+   "variants": [
+    "Fill=0",
+    "Fill=57",
+    "Fill=100"
+   ]
+  },
+  {
+   "id": "18129:1504",
+   "name": "Player Dock · v1",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 390,
+   "h": 406,
+   "props": {
+    "Status": [
+     "Listening",
+     "Paused"
+    ]
+   },
+   "variants": [
+    "Status=Listening",
+    "Status=Paused"
+   ]
+  },
+  {
+   "id": "18129:1528",
+   "name": "Script Card",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 764,
+   "h": 194,
+   "props": {
+    "Title": "TEXT",
+    "Overline": "TEXT",
+    "Meta": "TEXT",
+    "State": [
+     "Default",
+     "New"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=New"
+   ]
+  },
+  {
+   "id": "18129:1529",
+   "name": "Bottom Action Bar",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 390,
+   "h": 90,
+   "props": {}
+  },
+  {
+   "id": "18129:1535",
+   "name": "Sheet Header",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 390,
+   "h": 73,
+   "props": {
+    "Title": "TEXT"
+   }
+  },
+  {
+   "id": "18189:12717",
+   "name": "Image Placeholder",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 474,
+   "h": 170,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Theme": [
+     "Light",
+     "Dark"
+    ]
+   },
+   "variants": [
+    "Theme=Light",
+    "Theme=Dark"
+   ]
+  },
+  {
+   "id": "18189:12722",
+   "name": "Script Line",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 400,
+   "h": 604,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Name": "TEXT",
+    "Line": "TEXT",
+    "Type": [
+     "Partner",
+     "You",
+     "You hidden",
+     "You listening",
+     "You partial"
+    ]
+   },
+   "variants": [
+    "Type=Partner",
+    "Type=You",
+    "Type=You hidden",
+    "Type=You listening",
+    "Type=You partial"
+   ]
+  },
+  {
+   "id": "18189:12760",
+   "name": "Top Bar",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 440,
+   "h": 278,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Overline": "TEXT",
+    "Title": "TEXT",
+    "Trailing": "BOOLEAN",
+    "Type": [
+     "Brand",
+     "Scene",
+     "Back"
+    ]
+   },
+   "variants": [
+    "Type=Brand",
+    "Type=Scene",
+    "Type=Back"
+   ]
+  },
+  {
+   "id": "18189:12797",
+   "name": "Toggle Row",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 400,
+   "h": 317,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Title": "TEXT",
+    "Subtitle": "TEXT",
+    "Value": "TEXT",
+    "Control": [
+     "Off",
+     "On",
+     "Value"
+    ]
+   },
+   "variants": [
+    "Control=Off",
+    "Control=On",
+    "Control=Value"
+   ]
+  },
+  {
+   "id": "18189:12820",
+   "name": "Player Dock",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 440,
+   "h": 452,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Status": "TEXT",
+    "Count": "TEXT",
+    "Mode": [
+     "Memorize",
+     "Rehearse play",
+     "Rehearse pause"
+    ]
+   },
+   "variants": [
+    "Mode=Memorize",
+    "Mode=Rehearse play",
+    "Mode=Rehearse pause"
+   ]
+  },
+  {
+   "id": "18189:12928",
+   "name": "Character Row",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 400,
+   "h": 187,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Name": "TEXT",
+    "State": [
+     "Default",
+     "Selected"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Selected"
+   ]
+  },
+  {
+   "id": "18189:12945",
+   "name": "List Row",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 400,
+   "h": 235,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Index": "TEXT",
+    "Title": "TEXT",
+    "Subtitle": "TEXT",
+    "Icon": "INSTANCE_SWAP",
+    "Type": [
+     "Scene",
+     "Option"
+    ]
+   },
+   "variants": [
+    "Type=Scene",
+    "Type=Option"
+   ]
+  },
+  {
+   "id": "18189:12959",
+   "name": "Notice Card",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 350,
+   "h": 174,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Message": "TEXT"
+   }
+  },
+  {
+   "id": "18189:12982",
+   "name": "Voice Row",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 350,
+   "h": 69,
+   "description": "NOPSIS version of the wireframe component: same structure and layers, NOPSIS styles.",
+   "props": {
+    "Character": "TEXT",
+    "Voice": "TEXT",
+    "Note": "TEXT"
+   }
+  },
+  {
+   "id": "18191:19240",
+   "name": "Skeleton · Script",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 226,
+   "h": 238,
+   "description": "Loading skeleton for a script page. Phase 1 → 2 loops with Smart Animate (prototype).",
+   "props": {
+    "Phase": [
+     "1",
+     "2"
+    ]
+   },
+   "variants": [
+    "Phase=1",
+    "Phase=2"
+   ]
+  },
+  {
+   "id": "18191:19355",
+   "name": "Repeat Button",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 224,
+   "h": 80,
+   "description": "Repeat in the player: Off, All (repeat the scene), One (repeat this line). Yellow means on.",
+   "props": {
+    "State": [
+     "Off",
+     "All",
+     "One"
+    ]
+   },
+   "variants": [
+    "State=Off",
+    "State=All",
+    "State=One"
+   ]
+  },
+  {
+   "id": "18195:5605",
+   "name": "Hint Timer",
+   "type": "COMPONENT_SET",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 240,
+   "h": 120,
+   "description": "Hint button with its timer: the dark arc fills as silence runs out. Counting → Ready (ring closed, chip yellow). From the example in D13.",
+   "props": {
+    "State": [
+     "Counting",
+     "Ready"
+    ]
+   },
+   "variants": [
+    "State=Counting",
+    "State=Ready"
+   ]
+  },
+  {
+   "id": "18195:5905",
+   "name": "Logo/Google",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 20,
+   "h": 20,
+   "description": "Official Google \"G\" (gstatic.com asset). Do not redraw or recolour.",
+   "props": {}
+  },
+  {
+   "id": "18195:5916",
+   "name": "Logo/Apple",
+   "type": "COMPONENT",
+   "page": "Design System",
+   "section": "Design System",
+   "w": 20,
+   "h": 20,
+   "description": "Apple logo. Keep black on light buttons.",
+   "props": {}
+  },
+  {
+   "id": "18016:7162",
+   "name": "Logo",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Brand",
+   "w": 153,
+   "h": 40,
+   "description": "Nopsis wordmark — Bagel Fat One lettering, outlined; the O is the orange speech bubble. 138 × 36 in app, 206 × 54 on Log in.",
+   "props": {}
+  },
+  {
+   "id": "18016:7168",
+   "name": "Logo Mark",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Brand",
+   "w": 35,
+   "h": 40,
+   "props": {}
+  },
+  {
+   "id": "18016:7169",
+   "name": "App Icon",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Brand",
+   "w": 96,
+   "h": 96,
+   "props": {}
+  },
+  {
+   "id": "18029:13744",
+   "name": "Button",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Buttons",
+   "w": 1440,
+   "h": 348,
+   "description": "Primary = yellow highlighter (the one main action). Secondary = sheet + line. Dark = ink. Tertiary = text link (accentInk).",
+   "props": {
+    "Label": "TEXT",
+    "Leading icon": "BOOLEAN",
+    "Leading icon swap": "INSTANCE_SWAP",
+    "Trailing icon": "BOOLEAN",
+    "Trailing icon swap": "INSTANCE_SWAP",
+    "Type": [
+     "Primary",
+     "Secondary",
+     "Dark",
+     "Tertiary"
+    ],
+    "Size": [
+     "Large",
+     "Small"
+    ],
+    "State": [
+     "Default",
+     "Disabled"
+    ]
+   },
+   "variants": [
+    "Type=Primary, Size=Large, State=Default",
+    "Type=Primary, Size=Large, State=Disabled",
+    "Type=Primary, Size=Small, State=Default",
+    "Type=Primary, Size=Small, State=Disabled",
+    "Type=Secondary, Size=Large, State=Default",
+    "Type=Secondary, Size=Large, State=Disabled",
+    "Type=Secondary, Size=Small, State=Default",
+    "Type=Secondary, Size=Small, State=Disabled",
+    "Type=Dark, Size=Large, State=Default",
+    "Type=Dark, Size=Large, State=Disabled",
+    "Type=Dark, Size=Small, State=Default",
+    "Type=Dark, Size=Small, State=Disabled",
+    "Type=Tertiary, Size=Large, State=Default",
+    "Type=Tertiary, Size=Large, State=Disabled",
+    "Type=Tertiary, Size=Small, State=Default",
+    "Type=Tertiary, Size=Small, State=Disabled"
+   ]
+  },
+  {
+   "id": "18029:13775",
+   "name": "Icon Button",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Buttons",
+   "w": 512,
+   "h": 224,
+   "props": {
+    "Icon": "INSTANCE_SWAP",
+    "Style": [
+     "Outline",
+     "Bare",
+     "Primary",
+     "Dark",
+     "Glass"
+    ],
+    "Size": [
+     "Regular",
+     "Large"
+    ]
+   },
+   "variants": [
+    "Style=Outline, Size=Regular",
+    "Style=Outline, Size=Large",
+    "Style=Bare, Size=Regular",
+    "Style=Bare, Size=Large",
+    "Style=Primary, Size=Regular",
+    "Style=Primary, Size=Large",
+    "Style=Dark, Size=Regular",
+    "Style=Dark, Size=Large",
+    "Style=Glass, Size=Regular",
+    "Style=Glass, Size=Large"
+   ]
+  },
+  {
+   "id": "18029:13812",
+   "name": "Text Field",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 1178,
+   "h": 196,
+   "props": {
+    "Value": "TEXT",
+    "Label": "TEXT",
+    "Show label": "BOOLEAN",
+    "Action": "TEXT",
+    "Show action": "BOOLEAN",
+    "Helper": "TEXT",
+    "Show helper": "BOOLEAN",
+    "State": [
+     "Default",
+     "Filled",
+     "Focused",
+     "Error",
+     "Disabled"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Filled",
+    "State=Focused",
+    "State=Error",
+    "State=Disabled"
+   ]
+  },
+  {
+   "id": "18029:13819",
+   "name": "Text Area",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 1178,
+   "h": 204,
+   "props": {
+    "Value": "TEXT",
+    "State": [
+     "Default",
+     "Filled",
+     "Focused"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Filled",
+    "State=Focused"
+   ]
+  },
+  {
+   "id": "18029:13820",
+   "name": "Select",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 350,
+   "h": 56,
+   "props": {
+    "Value": "TEXT"
+   }
+  },
+  {
+   "id": "18029:13830",
+   "name": "Chip",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 401,
+   "h": 98,
+   "props": {
+    "Label": "TEXT",
+    "State": [
+     "Default",
+     "Selected",
+     "Dashed"
+    ]
+   },
+   "variants": [
+    "State=Default",
+    "State=Selected",
+    "State=Dashed"
+   ]
+  },
+  {
+   "id": "18029:13835",
+   "name": "Toggle",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 196,
+   "h": 94,
+   "props": {
+    "On": [
+     "false",
+     "true"
+    ]
+   },
+   "variants": [
+    "On=false",
+    "On=true"
+   ]
+  },
+  {
+   "id": "18029:13840",
+   "name": "Checkbox",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 140,
+   "h": 86,
+   "props": {
+    "Checked": [
+     "false",
+     "true"
+    ]
+   },
+   "variants": [
+    "Checked=false",
+    "Checked=true"
+   ]
+  },
+  {
+   "id": "18029:13844",
+   "name": "Radio",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 140,
+   "h": 86,
+   "props": {
+    "Selected": [
+     "false",
+     "true"
+    ]
+   },
+   "variants": [
+    "Selected=false",
+    "Selected=true"
+   ]
+  },
+  {
+   "id": "18029:13895",
+   "name": "Slider",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Form controls",
+   "w": 350,
+   "h": 36,
+   "description": "Scrubber for script position (Memorize). Move Thumb + resize Progress for value.",
+   "props": {}
+  },
+  {
+   "id": "18029:13864",
+   "name": "Progress Steps",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Navigation & system",
+   "w": 796,
+   "h": 137,
+   "props": {
+    "Steps": [
+     "3",
+     "2"
+    ],
+    "Current": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "variants": [
+    "Steps=3, Current=1",
+    "Steps=3, Current=2",
+    "Steps=3, Current=3",
+    "Steps=2, Current=1",
+    "Steps=2, Current=2"
+   ]
+  },
+  {
+   "id": "18029:13887",
+   "name": "Status Bar",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Navigation & system",
+   "w": 876,
+   "h": 114,
+   "props": {
+    "Theme": [
+     "Light",
+     "Dark"
+    ]
+   },
+   "variants": [
+    "Theme=Light",
+    "Theme=Dark"
+   ]
+  },
+  {
+   "id": "18029:13888",
+   "name": "Home Indicator",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Navigation & system",
+   "w": 876,
+   "h": 89,
+   "props": {
+    "Theme": [
+     "Light",
+     "Dark"
+    ]
+   },
+   "variants": [
+    "Theme=Light",
+    "Theme=Dark"
+   ]
+  },
+  {
+   "id": "18029:13894",
+   "name": "Speaker Tag",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Script",
+   "w": 256,
+   "h": 82,
+   "props": {
+    "Name": "TEXT",
+    "Type": [
+     "Yours",
+     "Partner"
+    ]
+   },
+   "variants": [
+    "Type=Yours",
+    "Type=Partner"
+   ]
+  },
+  {
+   "id": "18029:16181",
+   "name": "Book Cover",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 782,
+   "h": 293.5,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default",
+     "default 2",
+     "setup",
+     "default 3"
+    ]
+   },
+   "variants": [
+    "Variant=default",
+    "Variant=default 2",
+    "Variant=setup",
+    "Variant=default 3"
+   ]
+  },
+  {
+   "id": "18029:16182",
+   "name": "Cast Row",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 728,
+   "h": 143,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default",
+     "default 2"
+    ]
+   },
+   "variants": [
+    "Variant=default",
+    "Variant=default 2"
+   ]
+  },
+  {
+   "id": "18029:16183",
+   "name": "Scene Row",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 794,
+   "h": 136,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default false",
+     "default true"
+    ]
+   },
+   "variants": [
+    "Variant=default false",
+    "Variant=default true"
+   ]
+  },
+  {
+   "id": "18029:16184",
+   "name": "Mode Card",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 413,
+   "h": 138,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default"
+    ]
+   },
+   "variants": [
+    "Variant=default"
+   ]
+  },
+  {
+   "id": "18029:16185",
+   "name": "Script Line",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 4510,
+   "h": 530.5,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "current",
+     "yours",
+     "default",
+     "yours current editing",
+     "current 2",
+     "yours 2",
+     "default 2",
+     "yours current",
+     "yours 3",
+     "current 3",
+     "yours 4"
+    ]
+   },
+   "variants": [
+    "Variant=current",
+    "Variant=yours",
+    "Variant=default",
+    "Variant=yours current editing",
+    "Variant=current 2",
+    "Variant=yours 2",
+    "Variant=default 2",
+    "Variant=yours current",
+    "Variant=yours 3",
+    "Variant=current 3",
+    "Variant=yours 4"
+   ]
+  },
+  {
+   "id": "18029:16186",
+   "name": "Line Display Option",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 462.5,
+   "h": 162,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default false",
+     "default false 2",
+     "default true"
+    ]
+   },
+   "variants": [
+    "Variant=default false",
+    "Variant=default false 2",
+    "Variant=default true"
+   ]
+  },
+  {
+   "id": "18029:16187",
+   "name": "Wheel Picker",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 120,
+   "h": 166,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default"
+    ]
+   },
+   "variants": [
+    "Variant=default"
+   ]
+  },
+  {
+   "id": "18029:16188",
+   "name": "Settings Row",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 736,
+   "h": 191,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "delay",
+     "default"
+    ]
+   },
+   "variants": [
+    "Variant=delay",
+    "Variant=default"
+   ]
+  },
+  {
+   "id": "18029:16189",
+   "name": "Profile Card",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 413,
+   "h": 140,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "reh-box"
+    ]
+   },
+   "variants": [
+    "Variant=reh-box"
+   ]
+  },
+  {
+   "id": "18029:16190",
+   "name": "Plan Option",
+   "type": "COMPONENT_SET",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Patterns",
+   "w": 1175,
+   "h": 140,
+   "description": "Captured from repeated blocks in the wireframe; every occurrence on the Screens page is an instance of a variant here.",
+   "props": {
+    "Variant": [
+     "default false",
+     "chosen true",
+     "tall false"
+    ]
+   },
+   "variants": [
+    "Variant=default false",
+    "Variant=chosen true",
+    "Variant=tall false"
+   ]
+  },
+  {
+   "id": "18029:14119",
+   "name": "Illustration / Script pages 349",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Illustrations",
+   "w": 357,
+   "h": 227.5,
+   "description": "Raster placeholder captured from the client wireframe. Replace with final illustration.",
+   "props": {}
+  },
+  {
+   "id": "18029:14242",
+   "name": "Illustration / Script pages 78",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Illustrations",
+   "w": 86,
+   "h": 90,
+   "description": "Raster placeholder captured from the client wireframe. Replace with final illustration.",
+   "props": {}
+  },
+  {
+   "id": "18029:14311",
+   "name": "Illustration / Reading 218",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Illustrations",
+   "w": 225.5,
+   "h": 237.5,
+   "description": "Raster placeholder captured from the client wireframe. Replace with final illustration.",
+   "props": {}
+  },
+  {
+   "id": "18029:14313",
+   "name": "Illustration / Pen progress 302",
+   "type": "COMPONENT",
+   "page": "NOPSIS — Design System & Screens",
+   "section": "Illustrations",
+   "w": 309.5,
+   "h": 54,
+   "description": "Raster placeholder captured from the client wireframe. Replace with final illustration.",
+   "props": {}
+  }
+ ],
+ "icons": [
+  {
+   "id": "18015:1564",
+   "name": "Icon/angle-down",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1560",
+   "name": "Icon/angle-left",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1562",
+   "name": "Icon/angle-right",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1566",
+   "name": "Icon/angle-up",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1650",
+   "name": "Icon/apple",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1572",
+   "name": "Icon/arrow-export",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1568",
+   "name": "Icon/arrow-left",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1570",
+   "name": "Icon/arrow-right",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1606",
+   "name": "Icon/arrows-repeat",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1574",
+   "name": "Icon/battery-full",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1660",
+   "name": "Icon/bell",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1580",
+   "name": "Icon/book",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1582",
+   "name": "Icon/book-open-reader",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1676",
+   "name": "Icon/calendar",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1588",
+   "name": "Icon/camera",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1578",
+   "name": "Icon/chart-bar",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1590",
+   "name": "Icon/check",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1592",
+   "name": "Icon/check-circle",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1678",
+   "name": "Icon/clock",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1672",
+   "name": "Icon/comment-dots",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1638",
+   "name": "Icon/delete-left",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1596",
+   "name": "Icon/download",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1600",
+   "name": "Icon/edit",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1652",
+   "name": "Icon/envelope",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1640",
+   "name": "Icon/exchange-horizontal",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1670",
+   "name": "Icon/exclamation-circle",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1644",
+   "name": "Icon/eye",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1646",
+   "name": "Icon/eye-slash",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1584",
+   "name": "Icon/file-text",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1586",
+   "name": "Icon/file-upload",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1674",
+   "name": "Icon/filter",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1666",
+   "name": "Icon/globe",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1648",
+   "name": "Icon/google",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1602",
+   "name": "Icon/headphones",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1664",
+   "name": "Icon/heart",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1604",
+   "name": "Icon/home",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1668",
+   "name": "Icon/info-circle",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1654",
+   "name": "Icon/lock",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1658",
+   "name": "Icon/log-out",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1610",
+   "name": "Icon/microphone",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1614",
+   "name": "Icon/more-horizontal",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1616",
+   "name": "Icon/pause",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1618",
+   "name": "Icon/play",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1620",
+   "name": "Icon/plus",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1608",
+   "name": "Icon/rotate-left",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1642",
+   "name": "Icon/search",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1622",
+   "name": "Icon/settings",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1628",
+   "name": "Icon/shield",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1624",
+   "name": "Icon/sliders-horizontal",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1626",
+   "name": "Icon/sort-descending",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1632",
+   "name": "Icon/sparkle",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1662",
+   "name": "Icon/star",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1634",
+   "name": "Icon/step-backward",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1636",
+   "name": "Icon/step-forward",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1594",
+   "name": "Icon/times",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1656",
+   "name": "Icon/trash",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1598",
+   "name": "Icon/upload",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1630",
+   "name": "Icon/user",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1612",
+   "name": "Icon/video",
+   "page": "NOPSIS — Design System & Screens"
+  },
+  {
+   "id": "18015:1576",
+   "name": "Icon/wifi",
+   "page": "NOPSIS — Design System & Screens"
+  }
+ ],
+ "screens": [
+  {
+   "id": "18261:6701",
+   "name": "D01 · Log in",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Sign-in actions",
+     "trigger": "ON_CLICK",
+     "to": "D02 · Onboarding · Memorize"
+    },
+    {
+     "from": "Sign-in actions",
+     "trigger": "ON_CLICK",
+     "to": "D02 · Onboarding · Memorize"
+    },
+    {
+     "from": "Sign-in actions",
+     "trigger": "ON_CLICK",
+     "to": "D01b · Sign up · Email"
+    }
+   ]
+  },
+  {
+   "id": "18261:6712",
+   "name": "D02 · Onboarding · Memorize",
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "NEXT →",
+     "trigger": "ON_CLICK",
+     "to": "D03 · Onboarding · Rehearse"
+    },
+    {
+     "from": "Skip",
+     "trigger": "ON_CLICK",
+     "to": "D05 · One last thing"
+    }
+   ]
+  },
+  {
+   "id": "18261:6790",
+   "name": "D03 · Onboarding · Rehearse",
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "NEXT →",
+     "trigger": "ON_CLICK",
+     "to": "D04 · Onboarding · Audition"
+    },
+    {
+     "from": "Skip",
+     "trigger": "ON_CLICK",
+     "to": "D05 · One last thing"
+    }
+   ]
+  },
+  {
+   "id": "18261:6827",
+   "name": "D04 · Onboarding · Audition",
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "START →",
+     "trigger": "ON_CLICK",
+     "to": "D05 · One last thing"
+    },
+    {
+     "from": "Skip",
+     "trigger": "ON_CLICK",
+     "to": "D05 · One last thing"
+    }
+   ]
+  },
+  {
+   "id": "18261:6852",
+   "name": "D01b · Sign up · Email",
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D01c · Verify email"
+    }
+   ]
+  },
+  {
+   "id": "18261:6917",
+   "name": "D01c · Verify email",
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D02 · Onboarding · Memorize"
+    }
+   ]
+  },
+  {
+   "id": "18261:6982",
+   "name": "D05 · One last thing",
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D06 · Welcome"
+    }
+   ]
+  },
+  {
+   "id": "18261:7089",
+   "name": "D06 · Welcome",
+   "x": 0,
+   "y": 1124,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D08 · Reading the script"
+    }
+   ]
+  },
+  {
+   "id": "18261:7145",
+   "name": "D06b · Welcome · First-run tip",
+   "x": 470,
+   "y": 1124,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D08 · Reading the script"
+    },
+    {
+     "from": "Actions",
+     "trigger": "ON_CLICK",
+     "to": "D08 · Reading the script"
+    },
+    {
+     "from": "Actions",
+     "trigger": "ON_CLICK",
+     "to": "D08 · Reading the script"
+    }
+   ]
+  },
+  {
+   "id": "18261:7200",
+   "name": "D08 · Reading the script",
+   "x": 0,
+   "y": 2248,
+   "w": 390,
+   "h": 845,
+   "links": [
+    {
+     "from": "D08 · Reading the script",
+     "trigger": "AFTER_TIMEOUT",
+     "to": "D09a · Your part · Character"
+    },
+    {
+     "from": "Skeleton",
+     "trigger": "AFTER_TIMEOUT",
+     "to": "Phase=2"
+    },
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D06 · Welcome"
+    }
+   ]
+  },
+  {
+   "id": "18261:7244",
+   "name": "D09c · Your part · Voices",
+   "x": 1410,
+   "y": 3372,
+   "w": 390,
+   "h": 857,
+   "links": [
+    {
+     "from": "Voice Row",
+     "trigger": "ON_CLICK",
+     "to": "D09d · Change voice"
+    },
+    {
+     "from": "Voice Row",
+     "trigger": "ON_CLICK",
+     "to": "D09d · Change voice"
+    },
+    {
+     "from": "Voice Row",
+     "trigger": "ON_CLICK",
+     "to": "D09d · Change voice"
+    },
+    {
+     "from": "Voice Row",
+     "trigger": "ON_CLICK",
+     "to": "D09d · Change voice"
+    },
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D10 · Scene & action"
+    }
+   ]
+  },
+  {
+   "id": "18261:7318",
+   "name": "D09d · Change voice",
+   "x": 1880,
+   "y": 3372,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D09c · Your part · Voices"
+    }
+   ]
+  },
+  {
+   "id": "18261:7394",
+   "name": "D11b · Edit line",
+   "x": 470,
+   "y": 4729,
+   "w": 390,
+   "h": 875,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D11 · Memorize"
+    }
+   ]
+  },
+  {
+   "id": "18261:7503",
+   "name": "D12 · Your rehearsal",
+   "x": 0,
+   "y": 6001,
+   "w": 390,
+   "h": 1113,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D13 · Rehearse"
+    }
+   ]
+  },
+  {
+   "id": "18261:7610",
+   "name": "D15b · Prompter settings",
+   "x": 470,
+   "y": 8658,
+   "w": 390,
+   "h": 1153,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D15 · Audition"
+    }
+   ]
+  },
+  {
+   "id": "18261:7694",
+   "name": "D16 · Your take",
+   "x": 0,
+   "y": 10133,
+   "w": 390,
+   "h": 863,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D16b · Edit · Trim"
+    },
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D15 · Audition"
+    }
+   ]
+  },
+  {
+   "id": "18261:7772",
+   "name": "D16b · Edit · Trim",
+   "x": 470,
+   "y": 10133,
+   "w": 390,
+   "h": 863,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D16 · Your take"
+    }
+   ]
+  },
+  {
+   "id": "18261:7836",
+   "name": "D16c · Edit · Background",
+   "x": 940,
+   "y": 10133,
+   "w": 390,
+   "h": 865,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D16 · Your take"
+    }
+   ]
+  },
+  {
+   "id": "18261:7900",
+   "name": "D16d · Edit · Partner volume",
+   "x": 1410,
+   "y": 10133,
+   "w": 390,
+   "h": 863,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D16 · Your take"
+    }
+   ]
+  },
+  {
+   "id": "18261:7955",
+   "name": "D09a2 · Your part · Duplicate found",
+   "x": 470,
+   "y": 3372,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Notice Card",
+     "trigger": "ON_CLICK",
+     "to": "D09b · Your part · Merge"
+    },
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D09c · Your part · Voices"
+    }
+   ]
+  },
+  {
+   "id": "18261:8039",
+   "name": "D09b · Your part · Merge",
+   "x": 940,
+   "y": 3372,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Actions",
+     "trigger": "ON_CLICK",
+     "to": "D09a · Your part · Character"
+    },
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D09c · Your part · Voices"
+    }
+   ]
+  },
+  {
+   "id": "18261:8109",
+   "name": "D10 · Scene & action",
+   "x": 2350,
+   "y": 3372,
+   "w": 390,
+   "h": 847,
+   "links": [
+    {
+     "from": "List Row",
+     "trigger": "ON_CLICK",
+     "to": "D11 · Memorize"
+    },
+    {
+     "from": "List Row",
+     "trigger": "ON_CLICK",
+     "to": "D12 · Your rehearsal"
+    },
+    {
+     "from": "List Row",
+     "trigger": "ON_CLICK",
+     "to": "D15 · Audition"
+    }
+   ]
+  },
+  {
+   "id": "18261:8212",
+   "name": "D11 · Memorize",
+   "x": 0,
+   "y": 4729,
+   "w": 390,
+   "h": 992,
+   "links": []
+  },
+  {
+   "id": "18261:8325",
+   "name": "D13 · Rehearse",
+   "x": 0,
+   "y": 7357,
+   "w": 390,
+   "h": 879,
+   "links": [
+    {
+     "from": "D13 · Rehearse",
+     "trigger": "AFTER_TIMEOUT",
+     "to": "D13b · Rehearse · Hint ready"
+    }
+   ]
+  },
+  {
+   "id": "18261:8420",
+   "name": "D13b · Rehearse · Hint ready",
+   "x": 470,
+   "y": 7357,
+   "w": 390,
+   "h": 879,
+   "links": [
+    {
+     "from": "D13b · Rehearse · Hint ready",
+     "trigger": "AFTER_TIMEOUT",
+     "to": "D14 · End of scene"
+    }
+   ]
+  },
+  {
+   "id": "18261:8515",
+   "name": "D13c · Rehearse · Paused",
+   "x": 940,
+   "y": 7357,
+   "w": 390,
+   "h": 879,
+   "links": []
+  },
+  {
+   "id": "18261:8623",
+   "name": "D14 · End of scene",
+   "x": 1410,
+   "y": 7357,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D15 · Audition"
+    },
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D13 · Rehearse"
+    },
+    {
+     "from": "Button",
+     "trigger": "ON_CLICK",
+     "to": "D10 · Scene & action"
+    }
+   ]
+  },
+  {
+   "id": "18261:8713",
+   "name": "D15 · Audition",
+   "x": 0,
+   "y": 8658,
+   "w": 390,
+   "h": 845,
+   "links": [
+    {
+     "from": "Record dock",
+     "trigger": "ON_CLICK",
+     "to": "D16 · Your take"
+    }
+   ]
+  },
+  {
+   "id": "18261:8765",
+   "name": "D15c · Audition · Landscape",
+   "x": 940,
+   "y": 8658,
+   "w": 844,
+   "h": 390,
+   "links": []
+  },
+  {
+   "id": "18261:8788",
+   "name": "D12 · Your lines · options",
+   "x": 470,
+   "y": 6141,
+   "w": 390,
+   "h": 524,
+   "links": []
+  },
+  {
+   "id": "18261:8837",
+   "name": "D13 · Repeat · states",
+   "x": 1880,
+   "y": 8057,
+   "w": 327,
+   "h": 112,
+   "links": []
+  },
+  {
+   "id": "18261:8847",
+   "name": "D15b · Layout · options",
+   "x": 1943,
+   "y": 8658,
+   "w": 780,
+   "h": 386,
+   "links": []
+  },
+  {
+   "id": "18261:8903",
+   "name": "D16c · Background · options",
+   "x": 1880,
+   "y": 10263,
+   "w": 780,
+   "h": 552,
+   "links": []
+  },
+  {
+   "id": "18261:8983",
+   "name": "D09a · Your part · Character",
+   "x": 0,
+   "y": 3372,
+   "w": 390,
+   "h": 844,
+   "links": [
+    {
+     "from": "Bottom Action Bar",
+     "trigger": "ON_CLICK",
+     "to": "D09c · Your part · Voices"
+    }
+   ]
+  }
+ ]
+}

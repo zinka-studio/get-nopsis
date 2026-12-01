@@ -1,0 +1,64 @@
+<div id="s" style="font:12px system-ui;padding:10px 10px 4px">Connecting to the local server…</div>
+<div id="p" style="font:11px system-ui;padding:0 10px 6px;color:#666;min-height:14px"></div>
+<div style="padding:0 10px 10px;font:11px system-ui;color:#666">Keep this window open while Claude Code works. Server: localhost:3855</div>
+<script>
+// The plugin works in ANY file of this account (Plugins → Development). The server learns the open
+// file from /hello (fileKey + name + page + selection). The UI runs in its own iframe, so it keeps a
+// heartbeat (/beat) going while the main thread runs a job; the server never hands out a second job.
+const URL_ = 'http://localhost:3855';
+const s = document.getElementById('s'), p = document.getElementById('p');
+let info = null, job = null, jobs = 0, lastProgress = '', boot = true, closing = false;
+// Instance id: the server keeps only the window that opened last and tells any other one to close.
+const iid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+const set = t => s.textContent = t;
+const closeMe = () => { if (closing) return; closing = true; set('NOPSIS Bridge was opened in another file. Closing this window.'); parent.postMessage({ pluginMessage: { type: 'close' } }, '*'); };
+const post = (path, body) => fetch(URL_ + path, { method: 'POST', body: JSON.stringify(body) });
+const status = () => {
+  if (job) { set('Running job ' + job.id + ' · ' + Math.round((Date.now() - job.start) / 1000) + 's'); p.textContent = lastProgress; return; }
+  set('Connected · ' + (info ? info.fileName + ' · ' + info.currentPage.name : '') + ' · jobs: ' + jobs); p.textContent = '';
+};
+
+onmessage = async e => {
+  const m = e.data.pluginMessage; if (!m) return;
+  if (m.type === 'hello') {
+    info = m.info;
+    // boot=true tells the server this is a fresh plugin instance: any job it thought was running is gone.
+    try { const r = await post('/hello', Object.assign({ boot, iid }, info)); boot = false; if ((await r.json()).close) closeMe(); } catch (_) {}
+  }
+  if (m.type === 'progress') { lastProgress = m.msg; post('/progress', m).catch(() => {}); }
+  if (m.type === 'result') {
+    await post('/result', m).catch(() => {});
+    if (job && job.id === m.id) { job = null; jobs++; lastProgress = ''; }
+    status();
+  }
+};
+
+parent.postMessage({ pluginMessage: { type: 'hello' } }, '*');
+
+// Heartbeat: every second, busy or not.
+setInterval(() => {
+  if (closing) return;
+  post('/beat', { iid, busy: !!job, jobId: job ? job.id : null, ms: job ? Date.now() - job.start : 0 })
+    .then(r => r.json()).then(r => { if (r.close) closeMe(); else status(); })
+    .catch(() => set('Local server is not running (localhost:3855). Run: node server.js'));
+}, 1000);
+
+// Job poll: only when idle.
+async function poll() {
+  if (closing) return;
+  if (!job) {
+    try {
+      const r = await fetch(URL_ + '/next?iid=' + iid);
+      const j = await r.json();
+      if (j && j.close) { closeMe(); return; }
+      if (!info) parent.postMessage({ pluginMessage: { type: 'hello' } }, '*');
+      if (j && j.id) {
+        job = { id: j.id, start: Date.now() }; lastProgress = ''; status();
+        parent.postMessage({ pluginMessage: { type: 'job', id: j.id, code: j.code, budget: j.budget } }, '*');
+      }
+    } catch (_) { set('Local server is not running (localhost:3855). Run: node server.js'); }
+  }
+  setTimeout(poll, 500);
+}
+poll();
+</script>
