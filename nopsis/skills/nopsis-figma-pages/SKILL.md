@@ -18,8 +18,8 @@ Read `nopsis-design-system` first: `components.md`, `tokens.md`, `brand.md`, `sc
    with an explicit request.
 4. **Instances stay linked.** Never detach. After moving or copying, check `getMainComponentAsync()` on every
    instance (count before = count after, broken = 0).
-5. **Brand rules** from `brand.md`: light, one volt CTA, orange never a button, one marker note, selected = ink +
-   volt mark, fewer boxes, Bagel / Supreme / Caveat only.
+5. **Brand rules** from `brand.md`: light, one volt CTA, orange never a button, one marker note, no black buttons
+   (white or colored, black outline + shadow), selected = green, fewer boxes, Bagel / Supreme / Caveat only.
 6. **Copy comes from the user or the existing design.** Copy you wrote yourself is marked as a proposal in the report.
 7. **Annotations are not design.** Notes for reviewers go in a separate frame beside the screen, never inside it,
    and never as native annotations on a page meant for the team or the client.

@@ -15,7 +15,10 @@ const vars = [];
 for (const c of await figma.variables.getLocalVariableCollectionsAsync()) for (const id of c.variableIds) { const v = await figma.variables.getVariableByIdAsync(id); if (v) vars.push({ collection: c.name, name: v.name, type: v.resolvedType }); }
 
 const components = [], icons = [];
-for (const p of figma.root.children.filter(p => /design system/i.test(p.name))) {
+// --set PAGES=<regex> limits which pages are read (the old page "NOPSIS — Design System & Screens" is huge and can
+// freeze Figma); merge the skipped pages from the previous snapshot with tools/ds-diff.mjs --merge.
+const PAGE_RE = new RegExp(typeof PAGES !== 'undefined' ? PAGES : 'design system', 'i');
+for (const p of figma.root.children.filter(p => PAGE_RE.test(p.name))) {
   await p.loadAsync(); progress('components on ' + p.name);
   const found = await findAllSafe(p, n => n.type === 'COMPONENT_SET' || (n.type === 'COMPONENT' && n.parent.type !== 'COMPONENT_SET'), { skip: n => n.type === 'INSTANCE' });
   for (const n of found) {
@@ -34,12 +37,14 @@ for (const p of figma.root.children.filter(p => /design system/i.test(p.name))) 
 
 const screens = [];
 const B = figma.root.children.find(p => p.name === 'Build');
-if (B) {
+if (B && typeof SKIP_SCREENS === 'undefined') { // --set SKIP_SCREENS=1 skips the Build walk (merge screens from the previous snapshot)
   await B.loadAsync(); progress('Build');
+  const names = {}; for (const f of B.children) names[f.id] = f.name;
   for (const f of B.children.filter(n => n.type === 'FRAME')) {
     await step();
     const links = [];
-    await walk(f, async n => { if (n.reactions && n.reactions.length) for (const r of n.reactions) for (const a of r.actions || []) if (a.destinationId) { const d = await figma.getNodeByIdAsync(a.destinationId); links.push({ from: n.name, trigger: r.trigger && r.trigger.type, to: d ? d.name : a.destinationId }); } });
+    // sync findAll per frame: the async walk with getNodeByIdAsync froze Figma on a busy file (8.12)
+    for (const n of [f, ...f.findAll(x => x.reactions && x.reactions.length)]) for (const r of n.reactions || []) for (const a of r.actions || []) if (a.destinationId) links.push({ from: n.name, trigger: r.trigger && r.trigger.type, to: names[a.destinationId] || a.destinationId });
     screens.push({ id: f.id, name: f.name, x: r2(f.x), y: r2(f.y), w: r2(f.width), h: r2(f.height), links });
   }
 }

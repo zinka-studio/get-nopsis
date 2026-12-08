@@ -1,5 +1,5 @@
 {
- "scannedAt": "2026-12-01T08:49:48.373Z",
+ "scannedAt": "2026-12-08T00:10:40.080Z",
  "fileName": "NOPSIS",
  "fileKey": "vzrqkFpBydrIq29m7FpB7H",
  "pages": [
@@ -38,6 +38,10 @@
   {
    "id": "0:1",
    "name": "Start here"
+  },
+  {
+   "id": "18323:3248",
+   "name": "Design — v3 (7.12)"
   }
  ],
  "styles": {
@@ -119,7 +123,7 @@
     "name": "NOPSIS/Base/paper",
     "paints": [
      {
-      "color": "#FCFDE8"
+      "color": "#FFFFFB"
      }
     ]
    },
@@ -219,6 +223,33 @@
     "paints": [
      {
       "color": "#C83C00"
+     }
+    ]
+   },
+   {
+    "id": "S:4b4684bfda914e8b727de8742007b21759130a68,",
+    "name": "NOPSIS/Base/green",
+    "paints": [
+     {
+      "color": "#3DDC84"
+     }
+    ]
+   },
+   {
+    "id": "S:b8e2a11951693a919f9698bc3eabe2862a2dc5f6,",
+    "name": "NOPSIS/Base/violet",
+    "paints": [
+     {
+      "color": "#8B6CFF"
+     }
+    ]
+   },
+   {
+    "id": "S:a0d0d3997738487bd0b1ed6f6b95e08eae3f29ed,",
+    "name": "NOPSIS/Base/cream",
+    "paints": [
+     {
+      "color": "#FAF6EE"
      }
     ]
    },
@@ -3350,5 +3381,6 @@
     }
    ]
   }
- ]
+ ],
+ "note": "Components/icons on \"NOPSIS — Design System & Screens\" and Build screens carried from the 2026-12-01 scan (that page and the Build walk freeze Figma); styles and Design System components scanned fresh."
 }

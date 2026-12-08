@@ -26,7 +26,7 @@ Facts that are easy to get wrong:
 - Colors are **paint styles**, not Figma variables (`tokens.js` returns `[]` — expected).
 - Components live on page **Design System** (section "Design System"); the icon components (`Icon/<name>`) may
   still live on the older page "NOPSIS — Design System & Screens". `scan-ds.js` reads every page whose name contains "Design System".
-- Selected state = ink fill + volt mark. Pale volt (`voltSoft`) is for warnings only.
+- No black or grey buttons: buttons are white or colored, outline + hard shadow always black. Selected = colored fill (green) + ink text + black outline and hard shadow. No black or grey button/selected fills. Pale volt (`voltSoft`) only for warnings (D09a2/D09b). See brand.md rule 6.
 
 ## Scan rule — weekly, or when asked
 
@@ -44,6 +44,9 @@ If the bridge is not connected, say the scan is overdue and continue only with r
 1. `node figma-bridge/run.js --status` → `connected: true`, `fileName: "NOPSIS"`.
 2. `node figma-bridge/run.js figma-bridge/scripts/scan-ds.js --timeout=300000 > /tmp/ds-new.json`
    (on Windows use the session scratch folder). Check `"ok": true`.
+   If it times out (a busy file), wait until `--status` shows `busy:false`, then scan in parts:
+   `--set "PAGES=^Design System$" --set SKIP_SCREENS=1`, and carry the skipped pages / screens over from the
+   previous snapshot (say so in the CHANGELOG entry).
 3. `node .claude/skills/nopsis-design-system/tools/ds-diff.mjs .claude/skills/nopsis-design-system/snapshot/ds-snapshot.json /tmp/ds-new.json`
 4. No changes → only replace `snapshot/ds-snapshot.json` (new date) and add `- <date>: scan, no changes` to `CHANGELOG.md`.
 5. Changes → for each one, update the reference file that owns it:

@@ -7,14 +7,17 @@ the base palette is only referenced by them.
 // src/theme/colors.ts
 export const base = {
   ink: '#1F1F1F', night: '#121212', night2: '#2B2B2B',
-  paper: '#FCFDE8', sheet: '#FFFFFF', fog: '#CBDADA', mute: '#5C6464',
+  paper: '#FFFFFB', // was #FCFDE8 (banana) until 2026-12; screens no longer use it (white / cream instead)
+  sheet: '#FFFFFF', fog: '#CBDADA', mute: '#5C6464',
   volt: '#F5FF00', voltSoft: '#FBFFB8', voltDeep: '#D9E200',
   flare: '#FF4F00', flareSoft: '#FFE5D6',
   punch: '#FF4081', punchSoft: '#FFE3EC',
+  green: '#3DDC84', violet: '#8B6CFF', cream: '#FAF6EE', // added 2026-12-07
   danger: '#C83C00',
 } as const;
 
 export const colors = {
+  // Screens and bars use base.cream as their background (style NOPSIS/Base/cream); Bg/canvas is legacy.
   bg:     { canvas: '#FEFEFE', surface: '#FFFFFF', inverse: base.ink, subtle: '#F7FF2D' },
   text:   { primary: base.ink, muted: base.mute, inverse: '#EBF7F7', onVolt: base.ink,
             listen: base.flare, heard: base.punch, danger: base.danger },

@@ -11,7 +11,7 @@ Run on every frame you created or changed. Export at 1× and look; check numbers
 ## Brand
 - [ ] Exactly one volt primary action. Orange is not a button fill or shadow.
 - [ ] One orange Caveat marker note, rotated −4…−8°, pointing at what matters; not touching other text or borders.
-- [ ] Selected = ink fill + volt mark; pale volt only for warnings.
+- [ ] No black or grey button / chip / tag / selected fill; outlines and hard shadows are black. Selected = green + ink text; pale volt only for warnings.
 - [ ] Light screen (dark only for the audition camera).
 - [ ] Lists are hairline rows, not cards inside cards.
 
